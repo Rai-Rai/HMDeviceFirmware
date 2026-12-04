@@ -1,6 +1,6 @@
 ## Homematic Device Firmware Changelogs
 
-_last generated: 03.12.2026, 13:01:57 Uhr_
+_last generated: 04.12.2026, 12:55:02 Uhr_
 
 <details open><summary>HmIP</summary>
 
@@ -42,6 +42,7 @@ _last generated: 03.12.2026, 13:01:57 Uhr_
 | HmIP-DSD-PCB | [V1.0.6](changelogs/changelog_HmIP-DSD-PCB_update_V1_0_6_190927.md) |
 | HmIP-E27 | [V1.0.28](changelogs/changelog_HmIP-E27_update_V1_0_28_260305.md) |
 | HmIP-ESI | [V1.6.6](changelogs/changelog_HmIP-ESI_update_V1_6_6_250228.md) |
+| HmIP-ESI-I | [V1.0.22](changelogs/changelog_HmIP-ESI-I_update_V1_0_22_261127.md) |
 | HmIP-FAL230-C10 | [V2.4.6](changelogs/changelog_HmIP_FAL230_C10_update_2_4_6_230804.md) |
 | HmIP-FAL230-C6 | [V2.4.6](changelogs/changelog_HmIP_FAL230_C6_update_2_4_6_230804.md) |
 | HmIP-FAL24-C10 | [V2.6.0](changelogs/changelog_HmIP_FAL24_C10_update_2_6_0_260420.md) |
