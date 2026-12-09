@@ -1,6 +1,6 @@
 ## Homematic Device Firmware Changelogs
 
-_last generated: 08.12.2026, 12:54:32 Uhr_
+_last generated: 09.12.2026, 12:56:15 Uhr_
 
 <details open><summary>HmIP</summary>
 
@@ -41,7 +41,7 @@ _last generated: 08.12.2026, 12:54:32 Uhr_
 | HmIP-DRSI4 | [V3.2.0](changelogs/changelog_HmIP-DRSI4_update_V3_2_0_250522.md) |
 | HmIP-DSD-PCB | [V1.0.6](changelogs/changelog_HmIP-DSD-PCB_update_V1_0_6_190927.md) |
 | HmIP-E27 | [V1.0.28](changelogs/changelog_HmIP-E27_update_V1_0_28_260305.md) |
-| HmIP-ESI | [V1.6.6](changelogs/changelog_HmIP-ESI_update_V1_6_6_250228.md) |
+| HmIP-ESI | [V1.8.2](changelogs/changelog_HmIP-ESI_update_V1_8_2_260910.md) |
 | HmIP-ESI-I | [V1.0.22](changelogs/changelog_HmIP-ESI-I_update_V1_0_22_261127.md) |
 | HmIP-FAL230-C10 | [V2.4.6](changelogs/changelog_HmIP_FAL230_C10_update_2_4_6_230804.md) |
 | HmIP-FAL230-C6 | [V2.4.6](changelogs/changelog_HmIP_FAL230_C6_update_2_4_6_230804.md) |
@@ -51,6 +51,7 @@ _last generated: 08.12.2026, 12:54:32 Uhr_
 | HmIP-FALMOT-C8 | [V1.6.12](changelogs/changelog_HmIP-FALMOT-C8_update_V1_6_12_250527.md) |
 | HmIP-FBL | [V1.10.16](changelogs/changelog_HmIP-FBL_update_V1_10_16_231115.md) |
 | HmIP-FCI1 | [V1.0.14](changelogs/changelog_HmIP-FCI1_update_V1_0_14_181114.md) |
+| HmIP-FCI6 | [V1.2.0](changelogs/changelog_HmIP-FCI6_update_V1_2_0_260410.md) |
 | HmIP-FDT | [V2.2.4](changelogs/changelog_HmIP-FDT_update_V2_2_4_231123.md) |
 | HmIP-FROLL | [V1.10.16](changelogs/changelog_HmIP-FROLL_update_V1_10_16_230616.md) |
 | HmIP-FS6 | [V1.0.14](changelogs/changelog_HmIP-FS6_update_V1_0_14_260331.md) |
@@ -162,7 +163,7 @@ _last generated: 08.12.2026, 12:54:32 Uhr_
 | HmIP-WRC6-230-A | [V1.0.28](changelogs/changelog_HmIP-WRC6-230-A-F_update_V1_0_28_251120.md) |
 | HmIP-WRCC2 | [V2.2.14](changelogs/changelog_HmIP-WRCC2_update_V2_2_14_220406.md) |
 | HmIP-WRCD | [V1.4.8](changelogs/changelog_HmIP-WRCD_update_V1_4_8_230419.md) |
-| HmIP-WSM | [V1.4.12](changelogs/changelog_HmIP-WSM_update_V1_4_12_260702.md) |
+| HmIP-WSM | [V1.4.14](changelogs/changelog_HmIP-WSM_update_V1_4_14_260930.md) |
 | HmIP-WSS | [V1.2.10](changelogs/changelog_HmIP-WSS_update_V1_2_10_261005.md) |
 | HmIP-WSS-GB | [V1.2.10](changelogs/changelog_HmIP-WSS-GB_update_V1_2_10_261005.md) |
 | HmIP-WTH | [V3.0.2](changelogs/changelog_HmIP_WTH_update_3_0_2_240503.md) |
@@ -170,6 +171,7 @@ _last generated: 08.12.2026, 12:54:32 Uhr_
 | HmIP-WTH-2 | [V3.0.2](changelogs/changelog_HmIP_WTH_2_update_3_0_2_240416.md) |
 | HmIP-WTH-3 | [V1.4.8](changelogs/changelog_HmIP-WTH-3_update_V1_4_8_260415.md) |
 | HmIP-WTH-3-A | [V1.4.8](changelogs/changelog_HmIP-WTH-3-A_update_V1_4_8_260415.md) |
+| HmIP-WTH-A | [V1.2.8](changelogs/changelog_HmIP-WTH-A_update_V1_2_8_260803.md) |
 | HmIP-WTH-B-2 | [V1.4.4](changelogs/changelog_HmIP-WTH-B-2_update_V1_4_4_251128.md) |
 | HmIP-WTH-B-A | [V1.6.2](changelogs/changelog_HmIP-WTH-B-A_update_V1_6_2_260423.md) |
 | HmIP-WUA | [V1.0.16](changelogs/changelog_HmIP-WUA_update_V1_0_16_221028.md) |
@@ -181,7 +183,7 @@ _last generated: 08.12.2026, 12:54:32 Uhr_
 | HmIP-eTRV-B-2 | [V1.4.2](changelogs/changelog_HmIP_eTRV_B_2_update_1_4_2_250923.md) |
 | HmIP-eTRV-B-2_R4M | [V1.4.2](changelogs/changelog_HmIP-eTRV-B-2_R4M_update_V1_4_2_261001.md) |
 | HmIP-eTRV-C | [V1.4.014](changelogs/changelog_HmIP_eTRV_C_update_1_4_14_220128.md) |
-| HmIP-eTRV-C-2 | [V1.4.14](changelogs/changelog_HmIP-eTRV-C-2_update_V1_4_14_220128.md) |
+| HmIP-eTRV-C-2 | [V1.4.16](changelogs/changelog_HmIP-eTRV-C-2_update_V1_4_16_261008.md) |
 | HmIP-eTRV-CL | [V1.0.16](changelogs/changelog_HmIP-eTRV-CL_update_V1_0_16_221214.md) |
 | HmIP-eTRV-E | [V1.6.12](changelogs/changelog_HmIP-eTRV-E_update_V1_6_12_261016.md) |
 | HmIP-eTRV-E-A | [V1.6.12](changelogs/changelog_HmIP-eTRV-E-A_update_V1_6_12_261016.md) |
@@ -201,8 +203,8 @@ _last generated: 08.12.2026, 12:54:32 Uhr_
 | HmIPW-DRAVC | [V1.2.22](changelogs/changelog_HmIPW-DRAVC_update_V1_2_22_251124.md) |
 | HmIPW-DRBL4 | [V1.10.18](changelogs/changelog_HmIPW-DRBL4_update_V1_10_18_230728.md) |
 | HmIPW-DRD3 | [V2.0.6](changelogs/changelog_HmIPW-DRD3_update_V2_0_6_230412.md) |
-| HmIPW-DRI16 | [V1.4.6](changelogs/changelog_HmIPW-DRI16_update_V1_4_6_250526.md) |
-| HmIPW-DRI32 | [V1.4.6](changelogs/changelog_HmIPW-DRI32_update_V1_4_6_250526.md) |
+| HmIPW-DRI16 | [V1.4.8](changelogs/changelog_HmIPW-DRI16_update_V1_4_8_260619.md) |
+| HmIPW-DRI32 | [V1.4.8](changelogs/changelog_HmIPW-DRI32_update_V1_4_8_260619.md) |
 | HmIPW-DRS4 | [V3.4.0](changelogs/changelog_HmIPW-DRS4_update_V3_4_0_260707.md) |
 | HmIPW-DRS8 | [V3.4.0](changelogs/changelog_HmIPW-DRS8_update_V3_4_0_260707.md) |
 | HmIPW-FAL230-C10 | [V2.4.6](changelogs/changelog_HmIPW_FAL230_C10_update_2_4_6_230815.md) |
@@ -217,16 +219,16 @@ _last generated: 08.12.2026, 12:54:32 Uhr_
 | HmIPW-SMO230 | [V3.10.16](changelogs/changelog_HmIPW-SMO230_update_V3_10_16_261020.md) |
 | HmIPW-SMO230-A | [V3.10.16](changelogs/changelog_HmIPW-SMO230-A_update_V3_10_16_261020.md) |
 | HmIPW-SPI | [V1.0.30](changelogs/changelog_HmIPW-SPI_update_V1_0_30_190709.md) |
-| HmIPW-STH | [V3.0.2](changelogs/changelog_HmIPW_STH_update_3_0_2_240503.md) |
+| HmIPW-STH | [V3.2.0](changelogs/changelog_HmIPW_STH_update_3_2_0_260824.md) |
 | HmIPW-STH-A | [V3.2.0](changelogs/changelog_HmIPW_STH_A_update_3_2_0_260824.md) |
-| HmIPW-STHD | [V3.0.2](changelogs/changelog_HmIPW_STHD_update_3_0_2_240503.md) |
+| HmIPW-STHD | [V3.2.0](changelogs/changelog_HmIPW_STHD_update_3_2_0_260720.md) |
 | HmIPW-STHD-A | [V3.2.0](changelogs/changelog_HmIPW_STHD_A_update_3_2_0_260720.md) |
 | HmIPW-WGD | [V1.2.50](changelogs/changelog_HmIPW-WGD_update_V1_2_50_260928.md) |
 | HmIPW-WGD-PL | [V1.2.50](changelogs/changelog_HmIPW-WGD-PL_update_V1_2_50_260928.md) |
 | HmIPW-WRC2 | [V2.2.14](changelogs/changelog_HmIPW-WRC2_update_V2_2_14_221020.md) |
 | HmIPW-WRC6 | [V1.2.2](changelogs/changelog_HmIPW-WRC6_update_V1_2_2_221019.md) |
 | HmIPW-WTH | [V3.0.2](changelogs/changelog_HmIPW_WTH_update_3_0_2_240408.md) |
-| HmIPW-WTH-A | [V3.0.2](changelogs/changelog_HmIPW_WTH_A_update_3_0_2_240408.md) |
+| HmIPW-WTH-A | [V3.2.0](changelogs/changelog_HmIPW_WTH_A_update_3_2_0_260720.md) |
 </details>
 <details open><summary>ELV</summary>
 
@@ -234,7 +236,7 @@ _last generated: 08.12.2026, 12:54:32 Uhr_
 | ------------- |:-------------:|
 | ELV-SH-BM-S | [V1.0.0](changelogs/changelog_ELV-SH-BM-S_update_V1_0_0_231011.md) |
 | ELV-SH-CRC | [V2.8.8](changelogs/changelog_ELV-SH-CRC_update_V2_8_8_250620.md) |
-| ELV-SH-CTH | [V1.0.10](changelogs/changelog_ELV-SH-CTH_update_V1_0_10_240807.md) |
+| ELV-SH-CTH | [V1.2.2](changelogs/changelog_ELV-SH-CTH_update_V1_2_2_260623.md) |
 | ELV-SH-CTV | [V1.0.6](changelogs/changelog_ELV-SH-CTV_update_V1_0_6_241028.md) |
 | ELV-SH-KRC | [V2.8.8](changelogs/changelog_ELV-SH-KRC_update_V2_8_8_250708.md) |
 | ELV-SH-PTI2 | [V1.0.12](changelogs/changelog_ELV-SH-PTI2_update_V1_0_12_251023.md) |
@@ -242,7 +244,7 @@ _last generated: 08.12.2026, 12:54:32 Uhr_
 | ELV-SH-SPS25 | [V1.0.14](changelogs/changelog_ELV-SH-SPS25_update_V1_0_14_260917.md) |
 | ELV-SH-TACO | [V1.4.8](changelogs/changelog_ELV-SH-TACO_update_V1_4_8_260901.md) |
 | ELV-SH-WSC | [V1.0.8](changelogs/changelog_ELV-SH-WSC_update_V1_0_8_211001.md) |
-| ELV-SH-WSM | [V1.4.12](changelogs/changelog_ELV-SH-WSM_update_V1_4_12_260702.md) |
+| ELV-SH-WSM | [V1.4.14](changelogs/changelog_ELV-SH-WSM_update_V1_4_14_260930.md) |
 </details>
 <details open><summary>HM</summary>
 
