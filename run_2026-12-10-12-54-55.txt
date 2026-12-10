@@ -1,4 +1,4 @@
-External IP: 52.183.222.118
+External IP: 20.64.107.190
 Getting firmware list
 Downloading firmware file 1 of 256 (ELV-SH-BM-S).              
 Downloading firmware file 2 of 256 (ELV-SH-CRC).              
