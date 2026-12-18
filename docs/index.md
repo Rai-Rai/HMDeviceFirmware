@@ -1,6 +1,6 @@
 ## Homematic Device Firmware Changelogs
 
-_last generated: 17.12.2026, 12:55:57 Uhr_
+_last generated: 18.12.2026, 12:54:07 Uhr_
 
 <details open><summary>HmIP</summary>
 
@@ -43,8 +43,8 @@ _last generated: 17.12.2026, 12:55:57 Uhr_
 | HmIP-E27 | [V1.0.28](changelogs/changelog_HmIP-E27_update_V1_0_28_260305.md) |
 | HmIP-ESI | [V1.8.2](changelogs/changelog_HmIP-ESI_update_V1_8_2_260910.md) |
 | HmIP-ESI-I | [V1.0.22](changelogs/changelog_HmIP-ESI-I_update_V1_0_22_261127.md) |
-| HmIP-FAL230-C10 | [V2.4.6](changelogs/changelog_HmIP_FAL230_C10_update_2_4_6_230804.md) |
-| HmIP-FAL230-C6 | [V2.4.6](changelogs/changelog_HmIP_FAL230_C6_update_2_4_6_230804.md) |
+| HmIP-FAL230-C10 | [V2.6.0](changelogs/changelog_HmIP_FAL230_C10_update_2_6_0_260420.md) |
+| HmIP-FAL230-C6 | [V2.6.000](changelogs/changelog_HmIP_FAL230_C6_update_2_6_0_260420.md) |
 | HmIP-FAL24-C10 | [V2.6.0](changelogs/changelog_HmIP_FAL24_C10_update_2_6_0_260420.md) |
 | HmIP-FAL24-C6 | [V2.6.0](changelogs/changelog_HmIP_FAL24_C6_update_2_6_0_260420.md) |
 | HmIP-FALMOT-C12 | [V1.6.2](changelogs/changelog_HmIP_FALMOT_C12_update_V1_6_2_240611.md) |
@@ -123,7 +123,7 @@ _last generated: 17.12.2026, 12:55:57 Uhr_
 | HmIP-STE2-PCB | [V1.0.28](changelogs/changelog_HmIP-STE2-PCB_update_V1_0_28_220930.md) |
 | HmIP-STH | [V3.0.2](changelogs/changelog_HmIP_STH_update_3_0_2_240416.md) |
 | HmIP-STH-A | [V3.2.0](changelogs/changelog_HmIP_STH_A_update_3_2_0_260421.md) |
-| HmIP-STHD | [V3.0.2](changelogs/changelog_HmIP_STHD_update_3_0_2_240430.md) |
+| HmIP-STHD | [V3.2.0](changelogs/changelog_HmIP_STHD_update_3_2_0_260422.md) |
 | HmIP-STHD-A | [V3.2.0](changelogs/changelog_HmIP_STHD_A_update_3_2_0_260422.md) |
 | HmIP-STHD_L9D | [V1.2.8](changelogs/changelog_HmIP-STHD_L9D_update_V1_2_8_240731.md) |
 | HmIP-STHO | [V1.0.8](changelogs/changelog_HmIP-STHO_update_V1_0_8_230209.md) |
@@ -168,7 +168,7 @@ _last generated: 17.12.2026, 12:55:57 Uhr_
 | HmIP-WSS-GB | [V1.2.10](changelogs/changelog_HmIP-WSS-GB_update_V1_2_10_261005.md) |
 | HmIP-WTH | [V3.0.2](changelogs/changelog_HmIP_WTH_update_3_0_2_240503.md) |
 | HmIP-WTH-1 | [V1.2.8](changelogs/changelog_HmIP-WTH-1_update_V1_2_8_240816.md) |
-| HmIP-WTH-2 | [V3.0.2](changelogs/changelog_HmIP_WTH_2_update_3_0_2_240416.md) |
+| HmIP-WTH-2 | [V3.2.0](changelogs/changelog_HmIP_WTH_2_update_3_2_0_260420.md) |
 | HmIP-WTH-3 | [V1.4.8](changelogs/changelog_HmIP-WTH-3_update_V1_4_8_260415.md) |
 | HmIP-WTH-3-A | [V1.4.8](changelogs/changelog_HmIP-WTH-3-A_update_V1_4_8_260415.md) |
 | HmIP-WTH-A | [V1.2.8](changelogs/changelog_HmIP-WTH-A_update_V1_2_8_260803.md) |
