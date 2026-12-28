@@ -1,6 +1,6 @@
 ## Homematic Device Firmware Changelogs
 
-_last generated: 27.12.2026, 12:54:09 Uhr_
+_last generated: 28.12.2026, 12:54:05 Uhr_
 
 <details open><summary>HmIP</summary>
 
